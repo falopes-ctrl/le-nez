@@ -1,0 +1,58 @@
+{
+  "versao": 1,
+  "revisao": 1,
+  "perfil": {
+    "gosta": [],
+    "evita": [],
+    "hipoteses": [],
+    "prioridades": [],
+    "teto_brl": null,
+    "orcamento": {
+      "moeda": "EUR",
+      "teto": 60
+    }
+  },
+  "itens": [
+    {
+      "id": "f01",
+      "marca": "Casa X",
+      "nome": "Chá",
+      "concentracao": "EDT",
+      "estado": "frasco",
+      "quantidade": 1,
+      "acordes": ["verde", "cítrico"],
+      "ocasioes": ["trabalho"],
+      "notas": "Frasco cheio.",
+      "fonte": "relato do usuário"
+    },
+    {
+      "id": "f02",
+      "marca": "Casa X",
+      "nome": "Chá",
+      "concentracao": "EDT",
+      "estado": "frasco",
+      "quantidade": 1,
+      "acordes": ["verde", "cítrico"],
+      "ocasioes": ["trabalho"],
+      "notas": "Frasco pela metade.",
+      "fonte": "relato do usuário"
+    }
+  ],
+  "usos": [
+    {
+      "id": "f01",
+      "data": "2026-02-01",
+      "nota": 0
+    },
+    {
+      "id": "f01",
+      "data": "2026-02-02",
+      "nota": null
+    },
+    {
+      "id": "f01",
+      "data": "2026-02-03",
+      "nota": 8
+    }
+  ]
+}

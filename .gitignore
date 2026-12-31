@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+dist/
+.env*
+.venv/
+LE_NEZ_Acervo*.json
+*.xlsx
+*.docx

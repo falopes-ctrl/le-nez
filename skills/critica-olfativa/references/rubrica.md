@@ -1,0 +1,7 @@
+# Ficha de crítica
+Escala editorial 0–10, ancorada no uso pretendido. 0 contradiz o objetivo, 5 atende com ressalva importante, 8 atende bem, 10 é referência justificada para esse recorte. Use inteiros, com justificativa observável. Um traço intenso não é automaticamente uma virtude. Registre ND para o desconhecido. Não transforme um conjunto de opiniões em medição de laboratório.
+- Construção: qualidade olfativa percebida, integração, equilíbrio, complexidade, evolução, naturalidade percebida e originalidade. Naturalidade percebida é impressão, não composição.
+- Uso: persistência, projeção, rastro, versatilidade e valor pelo preço efetivamente encontrado. Para intensidade use escala fraco–intenso e para adequação use a rubrica.
+- Impressão: elegância, sensualidade, sofisticação, frescor, modernidade, presença, discrição, exclusividade, luxo percebido, potencial de agradar e risco de enjoar. Masculinidade ou feminilidade percebida somente se pertinente, como associação cultural e sem limitar usuários.
+- Afinidade pessoal: fundamente em pelo menos uma preferência confirmada e um contraponto. Sem dados pessoais use “a testar”. Não prometa atração.
+- Confiança por conclusão: alta para identificação inequívoca documentada ou uso pessoal repetido no contexto correspondente, média para relatos independentes coerentes, baixa para extrapolações ou conflito. Nota editorial nunca substitui confiança. Mostre só os eixos relevantes salvo pedido de ficha integral.

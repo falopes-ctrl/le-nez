@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Fabio Lopes"
+  },
+  "description": "Consultoria olfativa para descobrir aromas, entender preferências, escolher onde e como usar perfumes, avaliar ofertas e cuidar da coleção.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "brandColor": "#946C31",
+        "brandColorDark": "#E4C684",
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Other",
+        "composerIcon": "./assets/le-nez.png",
+        "defaultPrompt": [
+          "Que perfumes lembram uma biblioteca de madeira depois da chuva?",
+          "Vou do calor para uma reunião em sala pequena. Como usar meu perfume?",
+          "Me ajude a comparar duas amostras e entender meu gosto."
+        ],
+        "developerName": "Fabio Lopes",
+        "displayName": "LE NEZ",
+        "logo": "./assets/le-nez.png",
+        "longDescription": "Descubra, conheça, use, escolha e colecione fragrâncias. Comece com uma memória, foto ou nome. Explore aromas e casas do mundo, aprenda a aplicar, compare amostras e ofertas e acompanhe sua evolução em um diário. Aceita linguagem natural e 28 atalhos.",
+        "shortDescription": "Consultoria olfativa"
+      }
+    }
+  },
+  "name": "le-nez",
+  "version": "2.0.0"
+}
