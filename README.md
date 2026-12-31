@@ -1,8 +1,12 @@
-<p align="center"><img src="assets/le-nez.png" width="100" alt="LE NEZ"></p>
+[![LE NEZ — Your fragrance advisor · Seu consultor de perfumaria](docs/share.jpg)](https://falopes-ctrl.github.io/le-nez/)
 
 # LE NEZ
 
-**A fragrance advisor for ChatGPT and Codex** · [Português](#português) · [Download v2.0.0](https://github.com/falopes-ctrl/le-nez/releases/download/v2.0.0/LE-NEZ-2.0.0.zip)
+**A fragrance advisor for ChatGPT and Codex** · [Português](#português)
+
+[![Version 2.0.0](https://img.shields.io/badge/version-2.0.0-382210)](https://github.com/falopes-ctrl/le-nez/releases/tag/v2.0.0) ![28 shortcuts](https://img.shields.io/badge/shortcuts-28-80552d) ![English and Portuguese](https://img.shields.io/badge/guide-EN%20%2F%20PT-523a25)
+
+[Browse examples and search the 28 shortcuts](https://falopes-ctrl.github.io/le-nez/) · [Download the plugin](https://github.com/falopes-ctrl/le-nez/releases/download/v2.0.0/LE-NEZ-2.0.0.zip) · [Join the discussion](https://github.com/falopes-ctrl/le-nez/discussions)
 
 > “I love the smell of a bookshop after rain. How do I ask for that at a perfume counter without ending up with something musty?”
 
@@ -45,6 +49,8 @@ Photos can help identify a label but cannot authenticate the liquid. Wear time v
 ## Português
 
 **Consultor de perfumaria para ChatGPT e Codex** · [Baixar a versão 2.0.0](https://github.com/falopes-ctrl/le-nez/releases/download/v2.0.0/LE-NEZ-2.0.0.zip)
+
+[Veja exemplos e pesquise os 28 atalhos](https://falopes-ctrl.github.io/le-nez/pt/) · [Participe da discussão](https://github.com/falopes-ctrl/le-nez/discussions)
 
 > “Adoro o cheiro de uma livraria depois da chuva. Como peço isso na loja sem acabar com um perfume que lembra mofo?”
 
